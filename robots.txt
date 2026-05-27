@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rombensonn.github.io/shinomontazh-vladimir-pogodina-11/sitemap.xml

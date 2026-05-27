@@ -1,0 +1,37 @@
+{
+  "brand": {
+    "name": "Шиномонтаж на Погодина, 11",
+    "visualDirection": "industrial dark workshop",
+    "font": "Manrope"
+  },
+  "color": {
+    "graphite950": "#090a0b",
+    "graphite900": "#0d0f12",
+    "graphite850": "#12151a",
+    "graphite800": "#171b20",
+    "graphite700": "#242a31",
+    "steel500": "#808a94",
+    "steel300": "#c2c8cf",
+    "concrete100": "#e5ded2",
+    "concrete200": "#c8beb0",
+    "red": "#e32727",
+    "redDark": "#af1d1d",
+    "amber": "#f4b23c",
+    "route": "#2f8bd8",
+    "text": "#f4efe7"
+  },
+  "radius": {
+    "base": "6px",
+    "small": "4px"
+  },
+  "layout": {
+    "container": "1180px",
+    "headerHeight": "76px"
+  },
+  "assets": {
+    "hero": "assets/img/industrial-hero.jpg",
+    "balancing": "assets/img/wheel-balancing.jpg",
+    "discService": "assets/img/disc-service.jpg",
+    "fasteners": "assets/img/fasteners-detail.jpg"
+  }
+}

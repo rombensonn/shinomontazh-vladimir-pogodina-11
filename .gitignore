@@ -1,0 +1,5 @@
+backend/leads.csv
+*.log
+.env
+.DS_Store
+Thumbs.db
